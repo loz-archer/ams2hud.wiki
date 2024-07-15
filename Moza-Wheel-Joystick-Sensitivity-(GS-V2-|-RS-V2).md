@@ -22,7 +22,7 @@ Ideally Moza pit house would have an option to ignore diagonal presses of the st
 ![joy2key-options](https://github.com/user-attachments/assets/cd6b7b69-779a-43b7-9cd1-4e374f1b30b9)
 
 4. **Configure Joy2Key options button mapping**   
-   * On the options tab, click 'Button Mapping' and scroll to the bottom the the list that pops up. Let's edit `Button 116`.  
+   * On the options tab, click 'Button Mapping' and scroll to the bottom of the list that pops up. Let's edit `Button 116`.  
    * Change the first select drop down to match the up button of the joystick. In my instance that is `Button 5`.
    * Now for the second dropdown select box, select the button that corresponds to the right button of the joystick. In my instance this is `Button 6`.
    * Click `OK` to save this button alias mapping.
