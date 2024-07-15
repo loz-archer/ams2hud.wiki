@@ -31,7 +31,7 @@ Ideally Moza pit house would have an option to ignore diagonal presses of the st
 
 5. **Now go back to the device tab.**
    * You should now see the up and right for the joystick work as expected but you can't make them both press/highlight at the same time, as a diagonal.
-   * Scroll to the bottom of the buttons list in the deice tab. Now press the diagonal up/right as above and see Button 116 highlight. Success!
+   * Scroll to the bottom of the buttons list in the device tab. Now press the diagonal up/right as above and see Button 116 highlight. Success!
    * Leave the action of this button to `none` so it simply swallows up the input.
    * Now do the rest of the diagonal directions.
 
