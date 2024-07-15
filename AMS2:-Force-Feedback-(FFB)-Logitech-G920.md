@@ -1,5 +1,5 @@
 I find myself needing the default FFB values on occasion and can never find them.
-I currently use a Logitech G920 for my custom values and as always, they are a personal preference.
+These custom settings are a personal preference for the Logitech g920. Don't @ me.
 
 ***
 
