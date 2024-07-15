@@ -1,4 +1,4 @@
-The joysticks used on the Moza wheels are very sensitive. Because of this I'd actually prefer it if they were proper d-pad directional inputs rather than a pseudo analogue joysticks.
+The joysticks used on the Moza wheels are very sensitive. Because of this I'd actually prefer it if they were proper d-pad directional inputs rather than pseudo analogue joysticks.
 
 When mid-race and I need to change car settings or configure a pit stop in a hurry, rather than precise up/down movements I find the joystick changing values with left/right (and vice versa). This only adds more distraction from the cars I'm racing and the circuit. The worst case scenario, I accidentally select 'Swap Driver' by mistake and AI takes over after a pit stop. Nightmare.
 
