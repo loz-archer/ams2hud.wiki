@@ -10,6 +10,6 @@ I'll populate this with setup guides for the HUD along with some other, AMS2 foc
 ### Moza related
 
 [Moza Wheel Joystick Sensitivity](https://github.com/weareindi/ams2.skin--hud/wiki/Moza:-Wheel-Joystick-Sensitivity-(GS-V2-%7C-RS-V2))  
-[Moza R9 Wheel Base FFB Settings](https://github.com/weareindi/ams2.skin--hud/wiki/Moza:-R9-Wheelbase-FFB-(GS-V2---RS-V2))
+[Moza R9 Wheel Base FFB Settings](https://github.com/weareindi/ams2.skin--hud/wiki/Moza:-R9-Wheelbase-FFB-(GS-V2---RS-V2))   
 [Moza GS | RS Joy2Key Config](https://github.com/weareindi/ams2.skin--hud/wiki/Moza:-GS-V2---RS-V2-wheels-with-JoyToKey)
 
