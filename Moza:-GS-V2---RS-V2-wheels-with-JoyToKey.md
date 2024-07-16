@@ -28,8 +28,8 @@ There's no need to leave the circuit or the game at any point to change anything
 ## RS Only special combinations
 
 * Pressing the `Brake Bias` jog wheel in converts the Brake Bias into an `ABS` jog wheel.
-* Pressing the `S1` button turns the `Brake Bias` jog wheel into a `Fuel Map` Job wheel.
-* Pressing the `S2` button turns the `Brake Bias` jog wheel into a `Rear ARB` Job wheel and the `TC` jog wheel into a `Front ARB` jog wheel.
+* Pressing the `S1` button turns the `Brake Bias` jog wheel into a `Fuel Map` jog wheel.
+* Pressing the `S2` button turns the `Brake Bias` jog wheel into a `Rear ARB` jog wheel and the `TC` jog wheel into a `Front ARB` jog wheel.
 * Pressing the `FL` button looks behind the car. Holding the `TR` button and then pressing the `FL` button centres my VR headset.
 * Pressing `R` toggles headlights but holding the `TR` button and pressing the `R` button, turns on the windscreen wipers.
 * Holding `TR` + `R` + `Both Clutch Paddles` resets the vehicle. 
