@@ -8,7 +8,7 @@ Step aside in-game wheel profiles and make way for JoyToKey wheel profiles.
 
 These are my wheel profiles for Joy2Key. I've absolutely no idea of they can be used directly from my system to your system but place them inside your `documents/JoyToKey/` directory to try.
 
-[joy2key_configs.zip](https://github.com/user-attachments/files/16238242/joy2key_configs.zip)
+[joy2key_configs.zip](https://github.com/user-attachments/files/16912452/joy2key_configs.zip)
 
 For quick reference there are two main profiles. One for the GS wheel, the other for the RS wheel. The RS wheel, having less actual buttons - I have created 'fn/shift' based profiles that change what certain buttons do if a certain button is pressed. eg. I press the Brake Bias jog wheel in and the Brake Bias becomes an ABS jog wheel. I press it in again and it reverts to the Brake Bias profile. Lovely stuff.
 
